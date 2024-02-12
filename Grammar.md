@@ -15,9 +15,9 @@ The syntax of the production rules is defined as follows:<br /><br />
 `NONTERMINAL -> [TERMINAL | NONTERMINAL]`<br /><br />
 The square brackets indicate optional elements and are not part of the syntax.
 In order to learn the notation, the operators are now described in more detail.
-### Production rule definition operator
+### Production Rule Arrow Operator
 Production rules are therefore generally declared with an arrow (`->`). It does not matter how many spaces are defined before and after the symbol, but it is important that the arrow symbol is defined together as one symbol.
-### Empty Symbol
+### Empty Symbol Operator
 The empty symbol, which is normally marked as an epsilon, is marked with a dollar sign (`$`).
 ### Pipe Operator
 In the example above you can see that production rules are not limited to just one definition rule. This is a modification that we use to avoid defining the syntax unnecessarily long. The pipe symbol (`|`) indicates the other rules.
